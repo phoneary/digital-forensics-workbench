@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+demo_data/
+carved_output/
+*.log
+.DS_Store
+Thumbs.db
+
+DRDF_Test_Data/
+results/
+.pytest_cache/
